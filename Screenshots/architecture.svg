@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="980" height="560" fill="#ffffff"/>
+<text x="490" y="30" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">ComposeSecretClaimKit&#160;&#8212;&#160;from&#160;an&#160;answer&#160;to&#160;corrections</text>
+<rect x="20" y="60" width="220" height="90" rx="10" fill="#ddf4ff" stroke="#57606a"/>
+<text x="130.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">ProviderGatewayKit</text>
+<text x="130.0" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">routes&#160;the&#160;chat&#160;request</text>
+<text x="130.0" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">returns&#160;the&#160;answer&#160;text</text>
+<rect x="280" y="60" width="420" height="90" rx="10" fill="#fff8c5" stroke="#57606a"/>
+<text x="490.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">SecretLedger&#160;(actor)</text>
+<text x="490.0" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">one&#160;conversation:&#160;the&#160;compose&#160;file&#160;and&#160;.env&#160;carry&#160;over</text>
+<text x="490.0" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">a&#160;mistake&#160;stated&#160;again&#160;after&#160;its&#160;note&#160;is&#160;marked&#160;repeated</text>
+<rect x="740" y="60" width="220" height="90" rx="10" fill="#dafbe1" stroke="#57606a"/>
+<text x="850.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">SecretReport</text>
+<text x="850.0" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">verdict&#160;+&#160;one&#160;correction</text>
+<text x="850.0" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">per&#160;flagged&#160;claim</text>
+<rect x="20" y="200" width="300" height="140" rx="10" fill="#f6f8fa" stroke="#57606a"/>
+<text x="170.0" y="224" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">SceneReader&#160;+&#160;ProjectReader</text>
+<text x="170.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">compose&#160;file,&#160;.env,&#160;shell&#160;exports</text>
+<text x="170.0" y="260" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">declarations:&#160;file&#160;/&#160;environment&#160;/&#160;content</text>
+<text x="170.0" y="276" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">each&#160;service's&#160;grants&#160;and&#160;container&#160;paths</text>
+<text x="170.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">11&#160;file&#160;problems&#160;(undefined,&#160;conflicts,&#160;...)</text>
+<rect x="340" y="200" width="300" height="140" rx="10" fill="#f6f8fa" stroke="#57606a"/>
+<text x="490.0" y="224" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">SecretClaimReader</text>
+<text x="490.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">sentences&#160;&#8594;&#160;clauses&#160;&#8594;&#160;cues</text>
+<text x="490.0" y="260" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">16&#160;rules&#160;(8&#160;wrong&#160;+&#160;8&#160;that&#160;hold)</text>
+<text x="490.0" y="276" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">stated&#160;path,&#160;default&#160;place,&#160;uid/gid/mode</text>
+<text x="490.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">Swarm,&#160;build,&#160;other&#160;tools:&#160;stated&#160;nothing</text>
+<rect x="660" y="200" width="300" height="140" rx="10" fill="#f6f8fa" stroke="#57606a"/>
+<text x="810.0" y="224" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">SecretEvaluator</text>
+<text x="810.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">rules&#160;against&#160;Compose&#160;2.32.4</text>
+<text x="810.0" y="260" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">paths&#160;against&#160;the&#160;grants</text>
+<text x="810.0" y="276" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">mode&#160;against&#160;the&#160;source&#160;(file&#160;vs&#160;copy)</text>
+<text x="810.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">file&#160;lines:&#160;wrong&#160;or&#160;caution</text>
+<line x1="240" y1="105" x2="278" y2="105" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="700" y1="105" x2="738" y2="105" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="490" y1="150" x2="170" y2="198" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="490" y1="150" x2="490" y2="198" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="320" y1="270" x2="338" y2="270" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="640" y1="270" x2="658" y2="270" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="810" y1="200" x2="850" y2="152" stroke="#57606a" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="20" y="380" width="940" height="150" rx="10" fill="#ffffff" stroke="#57606a"/>
+<text x="490.0" y="404" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">What&#160;the&#160;oracle&#160;showed&#160;(docker&#160;compose&#160;config,&#160;up,&#160;stat&#160;in&#160;the&#160;container)</text>
+<text x="490.0" y="424" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">a&#160;secret&#160;lands&#160;at&#160;/run/secrets/&lt;target&#160;or&#160;key&gt;;&#160;a&#160;config&#160;at&#160;/&lt;target&#160;or&#160;key&gt;;&#160;name:&#160;never&#160;changes&#160;the&#160;path</text>
+<text x="490.0" y="440" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">file:&#160;sources&#160;are&#160;read-only&#160;bind&#160;mounts&#160;(uid/gid/mode&#160;ignored);&#160;copied&#160;values&#160;honour&#160;uid/gid/mode</text>
+<text x="490.0" y="456" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">external:&#160;true&#160;passes&#160;config&#160;but&#160;up&#160;stops&#160;(“unsupported&#160;external&#160;secret”);&#160;content:&#160;under&#160;a&#160;secret&#160;is&#160;refused</text>
+<text x="490.0" y="472" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">one&#160;path&#160;twice:&#160;last&#160;of&#160;a&#160;kind&#160;wins;&#160;secret&#160;+&#160;config:&#160;secret&#160;(files),&#160;config&#160;(copies),&#160;file&#160;+&#160;copy&#160;fails</text>
+<text x="490.0" y="488" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#424a53" text-anchor="middle">parity:&#160;132&#160;compose&#160;files,&#160;every&#160;refusal&#160;and&#160;every&#160;file's&#160;path,&#160;source,&#160;mode,&#160;uid&#160;and&#160;gid&#160;match</text>
+</svg>

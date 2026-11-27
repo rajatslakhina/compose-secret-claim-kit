@@ -182,7 +182,10 @@ the reader:
   phrase by phrase (`Round2Probes.swift`).
 - **A blind base rate**, by an agent that read neither the code nor the probes, wrote 40 correct and 10 wrong answers
   the way an assistant would: **0 of the 40 correct answers get a note**, 5 of the 10 wrong ones are caught
-  (`BlindProbes.swift`).
+  (`BlindProbes.swift`). That agent wrote paths and fields as plain text, which the path, place and `mode` readers
+  do not read, so the 40 were also run with paths, fields, variables, keys and commands put in backticks by a
+  script: still 0 of 40 (7 of them now gave a path, place or `mode` claim and 5 a rule claim, all holding), and 6 of
+  the 10 wrong ones caught.
 
 Two rounds that each found many false positives mean an unusual correct phrasing can still get a note: the kit
 says "this does not hold" with the reason, and a consumer should show it as a note, not refuse the answer. Across
